@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rasa Nusantara - Menu</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8f0;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #ff6b00, #ff9500);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #d35400;
+}
+
+.filter {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.filter button {
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 25px;
+    background: #ff7a00;
+    color: white;
+    cursor: pointer;
+}
+
+.filter button:hover {
+    background: #d35400;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 18px;
+}
+
+.info h3 {
+    margin-bottom: 8px;
+}
+
+.info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #e65c00 !important;
+    font-size: 20px !important;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.order {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: #25d366;
+    color: white;
+    padding: 11px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.order:hover {
+    background: #1da851;
+}
+
+footer {
+    margin-top: 40px;
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:500px) {
+    header h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍽️ RASA NUSANTARA</h1>
+    <p>Menu makanan lezat dengan harga bersahabat</p>
+</header>
+
+<div class="container">
+
+<h2>📋 Menu Kami</h2>
+
+<div class="filter">
+    <button onclick="filterMenu('all')">Semua</button>
+    <button onclick="filterMenu('nasi')">Nasi</button>
+    <button onclick="filterMenu('mie')">Mie</button>
+    <button onclick="filterMenu('ayam')">Ayam</button>
+    <button onclick="filterMenu('minuman')">Minuman</button>
+</div>
+
+<div class="menu">
+
+<!-- NASI GORENG -->
+<div class="card nasi">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🍳 Nasi Goreng Spesial</h3>
+<p>Nasi goreng dengan telur, ayam dan sayuran.</p>
+<p class="price">Rp15.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+<!-- NASI AYAM -->
+<div class="card nasi ayam">
+<img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🍗 Nasi Ayam</h3>
+<p>Nasi hangat dengan ayam goreng dan sambal.</p>
+<p class="price">Rp18.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+<!-- MIE -->
+<div class="card mie">
+<img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🍜 Mie Goreng</h3>
+<p>Mie goreng gurih dengan telur dan sayuran.</p>
+<p class="price">Rp13.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+<!-- MIE AYAM -->
+<div class="card mie ayam">
+<img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🍜 Mie Ayam</h3>
+<p>Mie kenyal dengan ayam dan kuah gurih.</p>
+<p class="price">Rp14.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+<!-- AYAM -->
+<div class="card ayam">
+<img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🍗 Ayam Goreng</h3>
+<p>Ayam goreng renyah dengan sambal khas.</p>
+<p class="price">Rp17.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+<!-- SOTO -->
+<div class="card ayam">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🍲 Soto Ayam</h3>
+<p>Soto ayam hangat dengan kuah gurih.</p>
+<p class="price">Rp14.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+<!-- ES TEH -->
+<div class="card minuman">
+<img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🧋 Es Teh Manis</h3>
+<p>Teh manis dingin yang menyegarkan.</p>
+<p class="price">Rp5.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+<!-- JUS -->
+<div class="card minuman">
+<img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h3>🥤 Jus Jeruk</h3>
+<p>Jus jeruk segar dan cocok menemani makanan.</p>
+<p class="price">Rp8.000</p>
+<a class="order" href="https://wa.me/6281234567890">Pesan Sekarang</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Rasa Nusantara</p>
+<p>🍴 Enak • Murah • Mantap</p>
+</footer>
+
+<script>
+function filterMenu(category) {
+
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+
+        if (
+            category === "all" ||
+            card.classList.contains(category)
+        ) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+}
+</script>
+
+</body>
+</html>
